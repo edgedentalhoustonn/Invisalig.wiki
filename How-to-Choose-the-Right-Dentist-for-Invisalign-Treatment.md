@@ -23,7 +23,7 @@
 <p style="text-align: justify;"><span style="color: #0e101a;">&nbsp;</span></p>
 <p style="text-align: justify;"><span style="color: #0e101a;">Not only is this more comfortable, but it also allows your dentist to simulate your future smile on screen so you can see your potential results before starting.</span></p>
 <p style="text-align: justify;"><span style="color: #0e101a;"></span></p>
-<p><span style="color: #0e101a;"><img src="https://www.edgedentalhouston.com/wp-content/uploads/2022/09/Edge-Dental-Houston.jpg.webp" border="0" alt="" width="450" height="800" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p><span style="color: #0e101a;"><img src="https://www.edgedentalhouston.com/wp-content/uploads/2022/09/Edge-Dental-Houston.jpg.webp" border="0" alt="" width="450" height="300" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
 <h2 style="text-align: justify;"><a></a>4. Ask About Their Use of AI and Smart Tools</h2>
 <p style="text-align: justify;"><span style="color: #0e101a;">Now, you can see the use of <strong style="mso-bidi-font-weight: normal;">AI in dentistry,</strong> and it&rsquo;s now common in most clinics. Some Invisalign providers use AI-driven tools to monitor your progress remotely. For example, smart tracking apps and digital check-ins allow you to stay on schedule without visiting the office regularly. </span></p>
 <p style="text-align: justify;"><span style="color: #0e101a;">&nbsp;</span></p>
